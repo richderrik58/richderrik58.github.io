@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richard Derrickson | Work samples</title>
+<style>
+:root{--ink:#16202b;--mute:#5a6775;--line:#dde3ea;--bg:#f6f8fa;--card:#fff;--acc:#0b5d8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px}.tag{font-size:18px;color:var(--mute);margin:0 0 18px}
+.intro{margin:0 0 8px;max-width:62ch}
+.links a{color:var(--acc);margin-right:18px;font-weight:600;text-decoration:none}.links a:hover{text-decoration:underline}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:44px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin:0 0 18px}
+.card h3{margin:0 0 2px;font-size:22px}.kind{color:var(--mute);font-size:15px;margin:0 0 14px}
+.card p{margin:0 0 12px}.card ul{margin:0 0 14px;padding-left:20px}.card li{margin:0 0 6px}
+.nums{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 16px}
+.num{flex:1 1 150px;border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--bg)}
+.num b{display:block;font-size:26px;line-height:1.1}.num span{font-size:14px;color:var(--mute)}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:7px;font-size:15px}
+.note{font-size:15px;color:var(--mute)}
+footer{margin-top:40px;font-size:14px;color:var(--mute)}
+</style></head><body><div class="wrap">
+
+<h1>Richard Derrickson</h1>
+<p class="tag">Data, email and operations work samples</p>
+<p class="intro">I spent twelve years running a school PE and athletics program, then built and launched a football scouting tool. These are three pieces of work that show how I handle data, test what I send, and check my results.</p>
+<p class="links"><a href="https://www.linkedin.com/in/richard-derrickson-22538b120">LinkedIn</a><a href="https://github.com/richderrik58">GitHub</a><a href="https://defwise.com">defwise.com</a></p>
+<p class="note">Purcellville, Virginia. Eastern time.</p>
+
+<h2>Data</h2>
+<div class="card">
+<h3>Customer records reconciliation</h3>
+<p class="kind">Take-home project, December 2026</p>
+<p>A sample company's customer records had drifted out of date. I matched them against a public source and worked out which records were duplicates, which had changed owners, and which had conflicting details.</p>
+<ul>
+<li>Every uncertain match went to a review queue. I checked each one by hand before any record was changed.</li>
+<li>Each decision was logged, so anyone could see what changed and why.</li>
+<li>It is a Python tool built with Claude as the engineer. I set the matching rules and validated the results.</li>
+</ul>
+<a class="btn" href="https://github.com/richderrik58/bellhaven-crm-reconciliation">See the code on GitHub</a>
+</div>
+
+<h2>Email</h2>
+<div class="card">
+<h3>An outreach email that went from 0 replies to 9%</h3>
+<p class="kind">Defwise, 2026</p>
+<div class="nums">
+<div class="num"><b>0 of 87</b><span>replies to the first version</span></div>
+<div class="num"><b>5 of 56</b><span>replies to the rewrite</span></div>
+<div class="num"><b>9%</b><span>reply rate after the change</span></div>
+</div>
+<p>I wrote the outreach for Defwise to high school head coaches. The first version got no replies at all, so I stopped sending and looked for the cause.</p>
+<ul>
+<li><b>The message was about the wrong thing.</b> It pitched predicting plays during a game. Coaches plan during the week, not on the sideline.</li>
+<li><b>Many addresses were guesses.</b> I had built them from a school's email pattern, and a lot of them never arrived.</li>
+</ul>
+<p>I rewrote the email around each coach's next opponent and sent it only to addresses printed on a school's own page. Of the 56 that were delivered, 5 coaches replied.</p>
+<p class="note">The sample is small. What it shows is the method: measure, find the cause, change it, measure again.</p>
+</div>
+
+<h2>Product</h2>
+<div class="card">
+<h3>Defwise</h3>
+<p class="kind">Scouting tool for high school football coaches, 2025 to present</p>
+<p>A coach uploads the game data he already exports from Hudl, and Defwise turns it into a scouting report on his next opponent.</p>
+<ul>
+<li>Built and launched with Claude as the engineer. I own the product, the documentation and all support, which is by email.</li>
+<li>Piloted with one high school head coach across three games of his data.</li>
+<li>I test every change before it goes live.</li>
+</ul>
+<a class="btn" href="https://defwise.com">Open defwise.com</a>
+</div>
+
+<h2>Background</h2>
+<div class="card">
+<p><b>Loudoun County Public Schools, 2014 to June 2026.</b> Educator, coach and program coordinator. Point of contact for 1,200+ students and families, 50+ requests a day, and accurate records for grades, attendance and rosters. 99% pass rate across 1,650 students.</p>
+<p style="margin:0"><b>Certifications.</b> SQL (Basic), HackerRank, 2026. HubSpot Sales Hub Software, 2026. CPR Instructor, American Red Cross. B.S. Physical Education, minor in Health, Salisbury University, 2014.</p>
+</div>
+
+<footer>Richard Derrickson. Reach me through LinkedIn.</footer>
+</div></body></html>
