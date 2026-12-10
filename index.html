@@ -18,11 +18,12 @@ h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute
 .btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:7px;font-size:15px}
 .note{font-size:15px;color:var(--mute)}
 footer{margin-top:40px;font-size:14px;color:var(--mute)}
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 14px}table.t th,table.t td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}table.t th{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}table.t td.n{text-align:right;font-variant-numeric:tabular-nums}table.t th.n{text-align:right}.shot{width:100%;border:1px solid var(--line);border-radius:8px}
 </style></head><body><div class="wrap">
 
 <h1>Richard Derrickson</h1>
 <p class="tag">Data, email and operations work samples</p>
-<p class="intro">I spent twelve years running a school PE and athletics program, then built and launched a football scouting tool. These are three pieces of work that show how I handle data, test what I send, and check my results.</p>
+<p class="intro">I spent twelve years running a school PE and athletics program, then built and launched a football scouting tool. These are four pieces of work that show how I handle data, test what I send, and check my results.</p>
 <p class="links"><a href="https://www.linkedin.com/in/richard-derrickson-22538b120">LinkedIn</a><a href="https://github.com/richderrik58">GitHub</a><a href="https://defwise.com">defwise.com</a></p>
 <p class="note">Purcellville, Virginia. Eastern time.</p>
 
@@ -37,6 +38,34 @@ footer{margin-top:40px;font-size:14px;color:var(--mute)}
 <li>It is a Python tool built with Claude as the engineer. I set the matching rules and validated the results.</li>
 </ul>
 <a class="btn" href="https://github.com/richderrik58/bellhaven-crm-reconciliation">See the code on GitHub</a>
+</div>
+
+<h2>Football analysis</h2>
+<div class="card">
+<h3>Opponent scouting: what does this team do, and when?</h3>
+<p class="kind">Seven seasons as a coach. Example below from November 2025.</p>
+<div class="nums">
+<div class="num"><b>127</b><span>plays charted for one opponent</span></div>
+<div class="num"><b>80%</b><span>of them from just two formations</span></div>
+<div class="num"><b>47 of 48</b><span>runs from the second formation</span></div>
+</div>
+<p>Each week I charted every play an upcoming opponent ran: down, distance, field position, formation, play and result. Then I sorted it and cross-referenced formation against play, and down and distance against run or pass, to find what they leaned on.</p>
+<table class="t">
+<tr><th>Formation</th><th class="n">Snaps</th><th class="n">Share</th><th>Most-called play from it</th><th class="n">Times</th></tr>
+<tr><td>Formation A</td><td class="n">53</td><td class="n">41%</td><td>Play A1</td><td class="n">6 of 53</td></tr>
+<tr><td>Formation B</td><td class="n">49</td><td class="n">38%</td><td>Play B1</td><td class="n">18 of 49</td></tr>
+<tr><td>Formation C</td><td class="n">4</td><td class="n">3%</td><td>No repeat</td><td class="n">1 of 4</td></tr>
+<tr><td>Formation D</td><td class="n">4</td><td class="n">3%</td><td>No repeat</td><td class="n">1 of 4</td></tr>
+<tr><td>All others</td><td class="n">17</td><td class="n">13%</td><td></td><td class="n"></td></tr>
+</table>
+<ul>
+<li>This opponent ran 102 of 127 plays from two formations. From Formation B, one play was called 18 times in 49 snaps, and 47 of its 48 run-or-pass plays were runs.</li>
+<li>They ran the ball on 80% of first downs and 88% of third downs, including 10 of 11 times on third and short.</li>
+<li><b>What I did with it:</b> I put the opponent's most-used and best plays on our practice script, each tagged with the down and distance where it showed up, so our players knew when they would see it in the game. Each practice day covered a different situation: a different down, the red zone, third and fourth down.</li>
+<li>I did this for every opponent in the 2025 season, 18 reports in all, and the same work in Excel and Google Sheets in earlier seasons.</li>
+</ul>
+<p class="note">Built from play data I charted. Team, formation and play names are replaced with generic labels. The run and pass report below is the original.</p>
+<img class="shot" src="football-down-distance-report.png" alt="Down and distance report: run and pass percentages by situation">
 </div>
 
 <h2>Email</h2>
