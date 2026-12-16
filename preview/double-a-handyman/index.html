@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Double A Handyman | Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10233f;--navy2:#0a1830;--yel:#ffc417;--ink:#16202e;--gray:#55606e;--rule:#d5d9df;--pale:#eef1f4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 18px/1.5 Barlow,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.cond{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.preview{background:#000;color:#fff;font-size:14px;padding:8px 16px;text-align:center}
+.top{background:var(--navy2);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px}
+.name{font:800 30px/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.name i{font-style:normal;background:var(--yel);color:var(--navy2);padding:0 7px;margin:0 3px}
+.top a{color:var(--yel);font:700 26px/1 "Barlow Condensed",Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.top small{display:block;color:#b9c3d1;font:500 12px/1.2 Barlow,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;text-align:right;margin-bottom:3px}
+.hero{background:var(--navy);color:#fff;border-bottom:10px solid var(--yel)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;padding-top:54px;padding-bottom:54px;align-items:end}
+h1{font-weight:800;font-size:clamp(46px,8.5vw,88px);line-height:.92;margin:0 0 20px}
+h1 em{font-style:normal;color:var(--yel)}
+.hero p{font-size:20px;max-width:30em;margin:0 0 26px;color:#dbe2ec}
+.go{display:inline-block;background:var(--yel);color:var(--navy2);font:800 24px/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;padding:17px 26px}
+.go.line{background:none;color:#fff;border:2px solid #fff;margin-left:10px}
+.badge{border:3px solid var(--yel);padding:20px 22px;text-align:center}
+.badge .n{font:800 92px/.9 "Barlow Condensed",Arial,sans-serif;color:var(--yel)}
+.badge .s{color:var(--yel);font-size:24px;letter-spacing:5px;margin:6px 0 8px}
+.badge .t{font:700 20px/1.15 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+section{padding:58px 0}
+h2{font-weight:800;font-size:44px;line-height:1;margin:0 0 6px}
+.sub{color:var(--gray);margin:0 0 26px}
+.jobs{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink);columns:2;column-gap:44px}
+.jobs li{break-inside:avoid;display:flex;gap:16px;padding:17px 0;border-bottom:1px solid var(--rule)}
+.jobs b{font:800 26px/1.1 "Barlow Condensed",Arial,sans-serif;color:#b98900;min-width:34px}
+.jobs h3{font-weight:700;font-size:25px;line-height:1.1;margin:0 0 3px}
+.jobs p{margin:0;color:var(--gray);font-size:16.5px}
+.band{background:var(--pale)}
+.words{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--rule);border-top:1px solid var(--rule);background:#fff}
+.words div{padding:22px 20px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.words strong{display:block;font:800 30px/1.05 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase}
+.words span{color:var(--gray);font-size:15.5px}
+.est .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px}
+.steps{list-style:none;padding:0;margin:22px 0 0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 0 18px 50px;position:relative;font-weight:500}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-3px;width:34px;height:34px;background:var(--navy);color:var(--yel);font:800 22px/34px "Barlow Condensed",Arial,sans-serif;text-align:center}
+form{border:3px solid var(--ink);padding:26px;display:grid;gap:16px;background:#fff}
+label{font:700 17px/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;display:grid;gap:7px}
+input,select,textarea{font:400 17px Barlow,Arial,sans-serif;padding:12px;border:1px solid #8b95a3;border-radius:0;width:100%;background:#fff;color:var(--ink)}
+textarea{min-height:104px;resize:vertical}
+button{font:800 24px/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;background:var(--navy);color:var(--yel);border:0;padding:17px;cursor:pointer}
+#sent{display:none;background:#fff6d6;border-left:6px solid var(--yel);padding:13px 15px;font-size:16px}
+footer{background:var(--navy2);color:#b9c3d1;padding:30px 0 96px;font-size:15.5px}
+footer .name{color:#fff;font-size:24px;margin-bottom:8px}
+footer a{color:var(--yel);text-decoration:none}
+.stick{display:none}
+@media(max-width:760px){
+ .hero .wrap,.est .wrap{grid-template-columns:1fr;gap:30px}
+ .hero .wrap{padding-top:38px;padding-bottom:38px}
+ .jobs{columns:1}.words{grid-template-columns:1fr 1fr}
+ .top small{display:none}.name{font-size:24px}.top a{font-size:21px}
+ .go.line{display:none}h2{font-size:36px}section{padding:42px 0}
+ .stick{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--yel);color:var(--navy2);text-align:center;font:800 24px/1 "Barlow Condensed",Arial,sans-serif;text-transform:uppercase;padding:17px;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="preview">Preview only. Built as a sample for Double A Handyman. Not live, and the form does not send.</div>
+
+<div class="top"><div class="wrap">
+  <div class="name">Double<i>A</i>Handyman</div>
+  <div><small>Call or text</small><a href="tel:+15408786639">(540) 878-6639</a></div>
+</div></div>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Fixed right.<br>On time.<br><em>Fair price.</em></h1>
+    <p>Handyman work for homes across Loudoun County. You get an estimate before anything starts, and the job gets done the way it was quoted.</p>
+    <a class="go" href="#estimate">Get an estimate</a><a class="go line" href="tel:+15408786639">(540) 878-6639</a>
+  </div>
+  <div class="badge">
+    <div class="n">5.0</div>
+    <div class="s">★★★★★</div>
+    <div class="t">49 Google reviews</div>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Jobs we take</h2>
+  <p class="sub">Sample list, taken from the work customers mention on Google. The owner sets the final list.</p>
+  <ul class="jobs">
+    <li><b>01</b><div><h3>Deck repair</h3><p>Loose boards, railings and steps made solid again.</p></div></li>
+    <li><b>02</b><div><h3>Kitchen repairs</h3><p>Cabinets, trim and fixtures put right.</p></div></li>
+    <li><b>03</b><div><h3>Bathroom repairs</h3><p>Fixes and updates without a full remodel.</p></div></li>
+    <li><b>04</b><div><h3>Quick repairs</h3><p>The small jobs on your list, cleared in one visit.</p></div></li>
+    <li><b>05</b><div><h3>Hanging and mounting</h3><p>Pictures, mirrors and shelves, level and secure.</p></div></li>
+    <li><b>06</b><div><h3>Not on the list?</h3><p>Ask. If we can do it, you'll get a straight answer.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What customers say</h2>
+  <p class="sub">The things people bring up most in their Google reviews.</p>
+  <div class="words">
+    <div><strong>Fair pricing</strong><span>The most common comment</span></div>
+    <div><strong>On time</strong><span>Shows up when promised</span></div>
+    <div><strong>Kind staff</strong><span>Easy to deal with</span></div>
+    <div><strong>Careful</strong><span>Respectful of your home</span></div>
+    <div><strong>Honest</strong><span>Estimates that hold</span></div>
+    <div><strong>Quick replies</strong><span>Answers your questions</span></div>
+  </div>
+</div></section>
+
+<section class="est" id="estimate"><div class="wrap">
+  <div>
+    <h2>Get an estimate</h2>
+    <ol class="steps">
+      <li>Tell us what needs fixing.</li>
+      <li>We call you back with questions and a price.</li>
+      <li>We show up on the day and do the work.</li>
+    </ol>
+  </div>
+  <form onsubmit="event.preventDefault();document.getElementById('sent').style.display='block';">
+    <label>Name<input required autocomplete="name"></label>
+    <label>Phone<input required type="tel" autocomplete="tel"></label>
+    <label>Job
+      <select><option>Deck repair</option><option>Kitchen repair</option><option>Bathroom repair</option><option>Quick repair</option><option>Hanging or mounting</option><option>Something else</option></select>
+    </label>
+    <label>Details<textarea placeholder="A sentence or two about the job"></textarea></label>
+    <button type="submit">Send it</button>
+    <div id="sent">Preview: on the live site this goes straight to the owner's phone and email.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="name">Double<i>A</i>Handyman</div>
+  Call or text <a href="tel:+15408786639">(540) 878-6639</a> · Loudoun County, Virginia<br>
+  Preview built by Richard Derrickson.
+</div></footer>
+<a class="stick" href="tel:+15408786639">Call (540) 878-6639</a>
+</body>
+</html>
