@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head><script>document.documentElement.classList.add('js')</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
 <title>Green Earth Landscaping | Preview</title>
@@ -71,7 +71,7 @@ button{justify-self:start;font:600 17px Jost,Arial,sans-serif;background:#fff;co
 #sent{display:none;font-size:15.5px;border-left:3px solid #9fd3c0;padding-left:12px}
 footer{padding:28px 0 96px;font-size:14.5px;color:var(--mut)}
 .stick{display:none}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}.js .rv.in{opacity:1;transform:none}
 .hl>*{opacity:0;animation:up 1s ease forwards}.hl>*:nth-child(2){animation-delay:.2s}.hl>*:nth-child(3){animation-delay:.4s}.hl>*:nth-child(4){animation-delay:.6s}
 @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rv,.hl>*{opacity:1;transform:none;animation:none}.hero>img{animation:none}}
@@ -111,4 +111,4 @@ footer{padding:28px 0 96px;font-size:14.5px;color:var(--mut)}
 <a class="stick" href="tel:+17037772210">Call (703) 777-2210</a><script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-</script></body></html>
+</script><script>setTimeout(function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})},2500)</script></body></html>
